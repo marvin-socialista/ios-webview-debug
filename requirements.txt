@@ -1,0 +1,6 @@
+# Core: talks to the device's webinspectord over usbmux.
+pymobiledevice3>=9.34.0
+
+# Needed only by scripts/cdp.py (the Chrome DevTools Protocol server).
+uvicorn>=0.30
+wsproto>=1.2
